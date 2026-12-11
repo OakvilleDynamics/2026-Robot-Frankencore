@@ -78,7 +78,6 @@ public class Robot extends LoggedRobot {
           default ->
               LoggedPowerDistribution.getInstance(1, HardwareConstants.REV_PDH_ID, ModuleType.REV);
         }
-        ;
 
         // Check git status and alert if there are uncommitted changes or if not on main branch
         if (BuildConstants.DIRTY == 1) {
