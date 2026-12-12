@@ -16,8 +16,8 @@
 
 ## Key differences from the 2026 FRC Source Code
 
-1. Updated to WPILib `2027.0.0-alpha-7`, including updated libraries and dependencies
-2. Non-updated libraries were removed or placeholders if such libraries are not available for WPILib `2027.0.0-alpha-7`
+1. Updated to WPILib `2027.0.0-alpha-8`, including updated libraries and dependencies
+2. Non-updated libraries were removed or placeholders if such libraries are not available for WPILib `2027.0.0-alpha-8`
 
 > [!WARNING]
 > This should never be used as competition code, and is only intended for research purposes. The FrankenCore robot is not a standard FRC robot, and may not be suitable for competition use.
@@ -34,7 +34,7 @@ More documentation on the specific findings of this project can be found in the 
 
 ## Requirements
 
-- WPILib `2027.0.0-alpha-7` or higher (for building and deploying robot code)
+- WPILib `2027.0.0-alpha-8` or higher (for building and deploying robot code)
 - Raspberry Pi 5 4GB or higher (for running SystemCore software)
 - CAN bus hardware (for communication between the Raspberry Pi and robot components)
   - A [Waveshare SN65HVD230](https://a.co/d/0aSDTU1l) is used for testing, but other CAN bus hardware may be used as well
